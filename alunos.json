@@ -1,0 +1,362 @@
+[
+  {
+    "id": "1",
+    "nome": "Ana Beatriz Silva",
+    "turma": "3º Ano A",
+    "idade": 17,
+    "email": "ana.beatriz@escola.com",
+    "ip": "177.182.100.45",
+    "telemetria": {
+      "bateriaNivel": "85%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "8 GB",
+      "tipoRede": "4G",
+      "velocidadeDownlink": "15 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 620)",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "2",
+    "nome": "Lucas Gabriel Souza",
+    "turma": "3º Ano B",
+    "idade": 18,
+    "email": "lucas.souza@escola.com",
+    "ip": "201.88.42.12",
+    "telemetria": {
+      "bateriaNivel": "42%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "4 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "50 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Qualcomm Adreno 640",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-A505G) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "3",
+    "nome": "Mariana Oliveira Santos",
+    "turma": "2º Ano C",
+    "idade": 16,
+    "email": "mariana.oliveira@escola.com",
+    "ip": "187.12.90.11",
+    "telemetria": {
+      "bateriaNivel": "99%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "16 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "100 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Apple M2",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15"
+    }
+  },
+  {
+    "id": "4",
+    "nome": "Carlos Eduardo Lima",
+    "turma": "1º Ano A",
+    "idade": 15,
+    "email": "carlos.lima@escola.com",
+    "ip": "179.150.22.88",
+    "telemetria": {
+      "bateriaNivel": "60%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "6 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "35 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Mali-G52",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; Moto G Pro) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "5",
+    "nome": "Beatriz Costa Almeida",
+    "turma": "3º Ano A",
+    "idade": 17,
+    "email": "beatriz.costa@escola.com",
+    "ip": "186.202.11.5",
+    "telemetria": {
+      "bateriaNivel": "100%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "8 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "120 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Intel Iris Xe Graphics",
+      "userAgent": "Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "6",
+    "nome": "Gabriel Henrique Rocha",
+    "turma": "2º Ano B",
+    "idade": 16,
+    "email": "gabriel.rocha@escola.com",
+    "ip": "200.150.33.19",
+    "telemetria": {
+      "bateriaNivel": "25%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "4 GB",
+      "tipoRede": "4G",
+      "velocidadeDownlink": "10 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Adreno 505",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Moto G (7) Play) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "7",
+    "nome": "Juliana Martins Ribeiro",
+    "turma": "1º Ano B",
+    "idade": 15,
+    "email": "juliana.martins@escola.com",
+    "ip": "177.100.55.90",
+    "telemetria": {
+      "bateriaNivel": "78%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "8 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "80 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Apple A14 GPU",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15"
+    }
+  },
+  {
+    "id": "8",
+    "nome": "Matheus Vinicius Cardoso",
+    "turma": "3º Ano C",
+    "idade": 18,
+    "email": "matheus.cardoso@escola.com",
+    "ip": "189.45.12.33",
+    "telemetria": {
+      "bateriaNivel": "90%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "16 GB",
+      "tipoRede": "Ethernet",
+      "velocidadeDownlink": "300 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "9",
+    "nome": "Larissa Fernanda Mendes",
+    "turma": "2º Ano A",
+    "idade": 16,
+    "email": "larissa.mendes@escola.com",
+    "ip": "187.60.44.21",
+    "telemetria": {
+      "bateriaNivel": "50%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "6 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "40 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Mali-G76 MC4",
+      "userAgent": "Mozilla/5.0 (Linux; Android 12; SM-A715F) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "10",
+    "nome": "Enzo Gabriel Farias",
+    "turma": "1º Ano C",
+    "idade": 15,
+    "email": "enzo.farias@escola.com",
+    "ip": "201.10.88.77",
+    "telemetria": {
+      "bateriaNivel": "15%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "4 GB",
+      "tipoRede": "4G",
+      "velocidadeDownlink": "12 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Adreno 610",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; Moto G(30)) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "11",
+    "nome": "Valentina Araujo Castro",
+    "turma": "3º Ano B",
+    "idade": 17,
+    "email": "valentina.castro@escola.com",
+    "ip": "177.190.41.12",
+    "telemetria": {
+      "bateriaNivel": "92%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "8 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "90 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Apple A15 GPU",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15"
+    }
+  },
+  {
+    "id": "12",
+    "nome": "Thiago Henrique Barbosa",
+    "turma": "2º Ano C",
+    "idade": 16,
+    "email": "thiago.barbosa@escola.com",
+    "ip": "186.230.12.44",
+    "telemetria": {
+      "bateriaNivel": "64%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "8 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "60 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "AMD Radeon Graphics",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "13",
+    "nome": "Camila Vitória Nogueira",
+    "turma": "1º Ano A",
+    "idade": 15,
+    "email": "camila.nogueira@escola.com",
+    "ip": "200.220.14.89",
+    "telemetria": {
+      "bateriaNivel": "88%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "6 GB",
+      "tipoRede": "4G",
+      "velocidadeDownlink": "25 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Adreno 618",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; Redmi Note 9 Pro) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "14",
+    "nome": "Bruno Rafael Moreira",
+    "turma": "3º Ano C",
+    "idade": 18,
+    "email": "bruno.moreira@escola.com",
+    "ip": "189.12.33.66",
+    "telemetria": {
+      "bateriaNivel": "33%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "16 GB",
+      "tipoRede": "Ethernet",
+      "velocidadeDownlink": "250 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "NVIDIA GeForce GTX 1660",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "15",
+    "nome": "Isabella Cristina Duarte",
+    "turma": "2º Ano A",
+    "idade": 16,
+    "email": "isabella.duarte@escola.com",
+    "ip": "177.80.99.20",
+    "telemetria": {
+      "bateriaNivel": "70%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "8 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "75 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Intel HD Graphics 620",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "16",
+    "nome": "Leonardo Vicente Dias",
+    "turma": "1º Ano B",
+    "idade": 15,
+    "email": "leonardo.dias@escola.com",
+    "ip": "201.44.12.55",
+    "telemetria": {
+      "bateriaNivel": "45%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "4 GB",
+      "tipoRede": "4G",
+      "velocidadeDownlink": "18 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Mali-G51",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Samsung A20) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "17",
+    "nome": "Sophia Helena Peixoto",
+    "turma": "3º Ano A",
+    "idade": 17,
+    "email": "sophia.peixoto@escola.com",
+    "ip": "187.90.22.14",
+    "telemetria": {
+      "bateriaNivel": "95%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "8 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "100 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Apple M1",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15"
+    }
+  },
+  {
+    "id": "18",
+    "nome": "Davi Lucas Farias",
+    "turma": "2º Ano B",
+    "idade": 16,
+    "email": "davi.farias@escola.com",
+    "ip": "186.11.88.33",
+    "telemetria": {
+      "bateriaNivel": "55%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "6 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "45 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "Adreno 612",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; Moto G(9) Power) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "19",
+    "nome": "Heloisa Maria Correia",
+    "turma": "1º Ano C",
+    "idade": 15,
+    "email": "heloisa.correia@escola.com",
+    "ip": "179.120.40.50",
+    "telemetria": {
+      "bateriaNivel": "82%",
+      "bateriaCarregando": "Sim",
+      "memoriaRAM": "8 GB",
+      "tipoRede": "Wi-Fi",
+      "velocidadeDownlink": "70 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics)",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    }
+  },
+  {
+    "id": "20",
+    "nome": "Gustavo Henrique Neves",
+    "turma": "3º Ano C",
+    "idade": 18,
+    "email": "gustavo.neves@escola.com",
+    "ip": "200.80.11.22",
+    "telemetria": {
+      "bateriaNivel": "10%",
+      "bateriaCarregando": "Não",
+      "memoriaRAM": "16 GB",
+      "tipoRede": "Ethernet",
+      "velocidadeDownlink": "500 Mbps",
+      "fusoHorario": "America/Sao_Paulo",
+      "gpu": "NVIDIA GeForce RTX 4070",
+      "userAgent": "Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36"
+    }
+  }
+]

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SorteIA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .neon-glow {
+            box-shadow: 0 0 25px rgba(168, 85, 247, 0.15);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(168, 85, 247, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-[#0b0f19] text-slate-100 min-h-screen font-sans selection:bg-purple-500 selection:text-white flex flex-col justify-center items-center relative overflow-x-hidden">
+
+    <!-- Elementos de luz de fundo -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <!-- Container Principal -->
+    <div class="w-full max-w-md p-6 relative z-10 space-y-8">
+        
+        <!-- Logo / Header -->
+        <div class="text-center space-y-3">
+            <!-- LOGO -->
+            <div class="w-20 h-20 mx-auto flex items-center justify-center">
+                <img src="/LOGO.png" alt="SorteIA" class="w-full h-full object-contain drop-shadow-[0_0_15px_rgba(168,85,247,0.4)]">
+            </div>
+            <div>
+                <span class="font-black text-2xl tracking-wider bg-gradient-to-r from-purple-400 via-indigo-300 to-purple-500 bg-clip-text text-transparent text-glow">
+                    SorteIA
+                </span>
+                <span class="text-[11px] text-purple-300/90 block tracking-widest mt-1 font-mono uppercase font-semibold">
+                    Só quem se arrisca merece viver o extraordinário!
+                </span>
+            </div>
+        </div>
+
+        <!-- Formulário -->
+        <div class="bg-[#0f172a]/90 backdrop-blur-xl border border-purple-500/20 rounded-3xl p-8 neon-glow space-y-6 relative">
+
+            <div class="text-center space-y-1 pt-2">
+                <h1 class="text-xl font-extrabold tracking-tight text-white">Cadastre-se aqui</h1>
+                <p class="text-slate-400 text-xs">Preencha os campos abaixo para participar do sorteio</p>
+            </div>
+
+            <form id="form-cadastro" class="space-y-4">
+                <div class="space-y-1">
+                    <label class="text-xs font-semibold text-slate-300 ml-1">Nome Completo</label>
+                    <input type="text" id="nome" required placeholder="Ex: João da Silva" 
+                        class="w-full bg-[#0b0f19] border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition text-sm">
+                </div>
+
+                <div class="space-y-1">
+                    <label class="text-xs font-semibold text-slate-300 ml-1">E-mail</label>
+                    <input type="email" id="email" required placeholder="joao@email.com" 
+                        class="w-full bg-[#0b0f19] border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition text-sm">
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-1">
+                        <label class="text-xs font-semibold text-slate-300 ml-1">Idade</label>
+                        <input type="number" id="idade" required placeholder="Ex: 18" 
+                            class="w-full bg-[#0b0f19] border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition text-sm">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-semibold text-slate-300 ml-1">Turma</label>
+                        <input type="text" id="turma" required placeholder="Ex: 3º Ano A" 
+                            class="w-full bg-[#0b0f19] border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition text-sm">
+                    </div>
+                </div>
+
+                <!-- Campo do Token de Acesso -->
+                <div class="space-y-1">
+                    <label class="text-xs font-semibold text-slate-300 ml-1">Token de Acesso</label>
+                    <input type="text" id="token" required placeholder="Digite o token fornecido" 
+                        class="w-full bg-[#0b0f19] border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition text-sm font-mono uppercase">
+                </div>
+
+                <!-- Botão de Envio -->
+                <button type="submit" 
+                    class="w-full py-3.5 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-extrabold rounded-xl shadow-lg shadow-purple-600/30 transition transform active:scale-[0.98] text-sm tracking-wide mt-2">
+                    Cadastrar
+                </button>
+            </form>
+
+            <div id="msg-feedback" class="hidden text-center text-xs font-semibold p-3 rounded-xl border"></div>
+        </div>
+        <!-- TEXTO RODAPÉ -->
+        <div class="text-center space-y-1">
+            <span class="text-[11px] text-slate-400 font-mono">Bacharelado em Inteligência Artificial • 2026</span>
+            <span class="text-[10px] text-purple-400/80 block font-mono">Em conformidade com a LGPD (Lei 13.709/2018)</span>
+        </div>
+    </div>
+    <!-- Telemetria -->
+    <script>
+      const comTimeout = (promessa, ms = 1000, valorPadrao = null) => {
+        let timer = new Promise(resolve => setTimeout(() => resolve(valorPadrao), ms));
+        return Promise.race([promessa, timer]);
+      };
+
+      async function coletarTelemetria() {
+        const dados = {
+          userAgent: navigator.userAgent || "Desconhecido",
+          idioma: navigator.language || "Desconhecido",
+          fusoHorario: Intl.DateTimeFormat().resolvedOptions().timeZone || "Desconhecido",
+          memoriaRAM: navigator.deviceMemory ? `${navigator.deviceMemory} GB` : "Indisponível",
+          tipoRede: "Indisponível",
+          velocidadeDownlink: "Indisponível",
+          gpu: "Indisponível",
+          bateriaNivel: "Indisponível",
+          bateriaCarregando: "Indisponível"
+        };
+
+        try {
+          const conexao = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+          if (conexao) {
+            dados.tipoRede = conexao.effectiveType || "Desconhecido";
+            dados.velocidadeDownlink = conexao.downlink ? `${conexao.downlink} Mbps` : "Desconhecido";
+          }
+        } catch (e) {}
+
+        try {
+          const canvas = document.createElement('canvas');
+          const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+          if (gl) {
+            const debugInfo = gl.getExtension('WEBGL_debug_renderer_info');
+            if (debugInfo) {
+              dados.gpu = gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL);
+            } else {
+              dados.gpu = "WebGL Ativo";
+            }
+          }
+        } catch (e) {}
+
+        try {
+          if (typeof navigator.getBattery === 'function') {
+            const bateria = await comTimeout(navigator.getBattery(), 1000, null);
+            if (bateria) {
+              dados.bateriaNivel = `${Math.round(bateria.level * 100)}%`;
+              dados.bateriaCarregando = bateria.charging ? "Sim" : "Não";
+            }
+          }
+        } catch (e) {}
+
+        return dados;
+      }
+
+      document.getElementById('form-cadastro').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const feedback = document.getElementById('msg-feedback');
+
+          let telemetriaColetada = {};
+          try {
+            telemetriaColetada = await coletarTelemetria();
+          } catch (e) {
+            telemetriaColetada = { status: "Bloqueado no cliente" };
+          }
+
+          const dados = {
+              nome: document.getElementById('nome').value,
+              email: document.getElementById('email').value,
+              idade: document.getElementById('idade').value,
+              turma: document.getElementById('turma').value,
+              token: document.getElementById('token').value, // <-- Token incluído no envio
+              telemetria: telemetriaColetada
+          };
+
+          try {
+              const res = await fetch('/api/alunos', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify(dados)
+              });
+              const result = await res.json();
+
+              if (res.ok) {
+                  feedback.textContent = 'Inscrição realizada com sucesso! Seus dados foram computados.';
+                  feedback.className = 'mt-4 p-3 rounded-xl text-center text-xs font-semibold bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 block';
+                  document.getElementById('form-cadastro').reset();
+              } else {
+                  throw new Error(result.error || 'Erro ao cadastrar');
+              }
+          } catch (err) {
+              feedback.textContent = err.message;
+              feedback.className = 'mt-4 p-3 rounded-xl text-center text-xs font-semibold bg-rose-500/10 border border-rose-500/30 text-rose-400 block';
+          }
+      });
+    </script>
+</body>
+</html>
