@@ -67,9 +67,13 @@
                             class="w-full bg-[#0b0f19] border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition text-sm">
                     </div>
                     <div class="space-y-1">
-                        <label class="text-xs font-semibold text-slate-300 ml-1">Turma</label>
-                        <input type="text" id="turma" required placeholder="Ex: 3º Ano A" 
-                            class="w-full bg-[#0b0f19] border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition text-sm">
+                        <label class="text-xs font-semibold text-slate-300 ml-1">Sexo</label>
+                        <select id="turma" required 
+                            class="w-full bg-[#0b0f19] border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition text-sm">
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="Masculino">Masculino</option>
+                            <option value="Feminino">Feminino</option>
+                        </select>
                     </div>
                 </div>
 
@@ -164,8 +168,8 @@
               nome: document.getElementById('nome').value,
               email: document.getElementById('email').value,
               idade: document.getElementById('idade').value,
-              turma: document.getElementById('turma').value,
-              token: document.getElementById('token').value, // <-- Token incluído no envio
+              turma: document.getElementById('turma').value, // Envia o valor selecionado (Masculino/Feminino)
+              token: document.getElementById('token').value,
               telemetria: telemetriaColetada
           };
 
